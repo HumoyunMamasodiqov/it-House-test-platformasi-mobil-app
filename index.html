@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>It House - O'quv Markazi Test Platformasi</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#3B82F6" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#3B82F6",
+              secondary: "#F59E0B",
+            },
+            borderRadius: {
+              none: "0px",
+              sm: "4px",
+              DEFAULT: "8px",
+              md: "12px",
+              lg: "16px",
+              xl: "20px",
+              "2xl": "24px",
+              "3xl": "32px",
+              full: "9999px",
+              button: "8px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      :where([class^="ri-"])::before {
+        content: "\f3c2";
+      }
+    </style>
+    <style>
+      #splash img {
+        animation: zoom 1.2s ease-in-out;
+      }
+
+      @keyframes zoom {
+        0% {
+          transform: scale(0.5);
+          opacity: 0;
+        }
+        100% {
+          transform: scale(1);
+          opacity: 1;
+        }
+      }
+    </style>
+  </head>
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("/service-worker.js");
+    }
+  </script>
+
+  <body class="bg-gray-50 min-h-screen">
+    <!-- SPLASH SCREEN -->
+    <div
+      id="splash"
+      class="fixed inset-0 bg-white flex flex-col items-center justify-center z-[9999]"
+    >
+      <img
+        src="logo.png"
+        class="w-28 h-28 mb-4 rounded-2xl"
+        alt="IT House Logo"
+      />
+
+      <h1 class="text-2xl font-bold text-primary">IT House</h1>
+      <p class="text-gray-500 mt-1">Academy</p>
+    </div>
+
+    <nav class="fixed top-0 w-full bg-white shadow-sm z-50">
+      <div class="px-4 py-3">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center space-x-3 relative">
+            <img
+              class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center"
+              src="logo.png"
+              alt=""
+            />
+            <h1 class="font-semibold text-xl text-primary">IT House</h1>
+            <p
+              class="text-sm font-semibold text-gray-600 absolute top-[21px] left-[35px]"
+            >
+              Academy
+            </p>
+          </div>
+          <div class="flex items-center space-x-3">
+            <div
+              class="w-8 h-8 flex items-center justify-center cursor-pointer"
+            >
+              <i class="ri-user-line text-gray-600 text-lg"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="pt-16 pb-20 px-4">
+      <section class="mt-6">
+        <div
+          class="bg-gradient-to-r from-primary to-blue-600 rounded-2xl p-6 text-white relative overflow-hidden"
+        >
+          <img
+            src="https://readdy.ai/api/search-image?query=Modern%20educational%20technology%20background%20with%20geometric%20patterns%2C%20digital%20learning%20elements%2C%20books%20and%20computer%20screens%2C%20clean%20minimalist%20design%2C%20blue%20and%20white%20color%20scheme%2C%20professional%20academic%20atmosphere&width=375&height=200&seq=hero_bg&orientation=landscape"
+            alt="Hero Background"
+            class="absolute inset-0 w-full h-full object-cover opacity-20"
+          />
+          <div class="relative z-10">
+            <h2 class="text-2xl font-bold mb-2">Bilim darajangizni aniqlang</h2>
+            <p class="text-blue-100 mb-4">
+              Professional test orqali o'z levelingizni toping va mos darslarni
+              boshlang
+            </p>
+            <a href="https://ithousedaraja.pythonanywhere.com/">
+              <button
+                class="bg-white text-primary px-6 py-3 !rounded-button font-semibold cursor-pointer"
+              >
+                Testni boshlash
+              </button>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="mt-8">
+        <div class="flex items-center justify-between mb-4">
+          <h3 class="text-lg font-semibold text-gray-900">Test turlari</h3>
+        </div>
+        <div class="grid grid-cols-2 gap-4">
+          <div
+            class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 cursor-pointer"
+          >
+            <div class="w-12 h-12 bg-blue-100 rounded-lg mb-3 overflow-hidden">
+              <img
+                src="https://readdy.ai/api/search-image?query=icon%2C%203D%20cartoon%20assessment%20test%2C%20evaluation%20checklist%20with%20checkmarks%2C%20the%20icon%20should%20take%20up%2070%25%20of%20the%20frame%2C%20vibrant%20blue%20colors%20with%20soft%20gradients%2C%20minimalist%20design%2C%20smooth%20rounded%20shapes%2C%20subtle%20shading%2C%20no%20outlines%2C%20centered%20composition%2C%20isolated%20on%20white%20background%2C%20playful%20and%20friendly%20aesthetic%2C%20isometric%20perspective%2C%20high%20detail%20quality%2C%20clean%20and%20modern%20look%2C%20single%20object%20focus&width=48&height=48&seq=level_test&orientation=squarish"
+                alt="Level Test"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <a href="https://ithousedaraja.pythonanywhere.com/">
+              <h4 class="font-semibold text-gray-900 mb-1">Level aniqlash</h4>
+            </a>
+            <p class="text-xs text-gray-600">
+              Hozirgi bilim darajangizni baholang
+            </p>
+          </div>
+          <div
+            class="bg-white rounded-xl p-4 shadow-sm border border-gray-100 cursor-pointer"
+          >
+            <div
+              class="w-12 h-12 bg-orange-100 rounded-lg mb-3 overflow-hidden"
+            >
+              <img
+                src="https://readdy.ai/api/search-image?query=icon%2C%203D%20cartoon%20progress%20ladder%2C%20step%20by%20step%20advancement%20with%20arrow%20pointing%20up%2C%20the%20icon%20should%20take%20up%2070%25%20of%20the%20frame%2C%20vibrant%20orange%20colors%20with%20soft%20gradients%2C%20minimalist%20design%2C%20smooth%20rounded%20shapes%2C%20subtle%20shading%2C%20no%20outlines%2C%20centered%20composition%2C%20isolated%20on%20white%20background%2C%20playful%20and%20friendly%20aesthetic%2C%20isometric%20perspective%2C%20high%20detail%20quality%2C%20clean%20and%20modern%20look%2C%20single%20object%20focus&width=48&height=48&seq=progress_test&orientation=squarish"
+                alt="Progress Test"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h4 class="font-semibold text-gray-900 mb-1">Levelga o'tish</h4>
+            <p class="text-xs text-gray-600">
+              Keyingi bosqichga o'tish imkoniyati
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <nav class="fixed bottom-0 w-full bg-white border-t border-gray-200 z-50">
+      <div class="grid grid-cols-4 h-16">
+        <button
+          class="flex flex-col items-center justify-center space-y-1 cursor-pointer"
+        >
+          <div class="w-6 h-6 flex items-center justify-center">
+            <i class="ri-home-line text-primary text-lg"></i>
+          </div>
+          <span class="text-xs text-primary font-medium">Bosh sahifa</span>
+        </button>
+        <button
+          class="flex flex-col items-center justify-center space-y-1 cursor-pointer"
+        >
+          <div class="w-6 h-6 flex items-center justify-center">
+            <i class="ri-file-list-line text-gray-400 text-lg"></i>
+          </div>
+          <a href="https://ithousedaraja.pythonanywhere.com/">
+            <span class="text-xs text-gray-400">Testlar</span>
+          </a>
+        </button>
+        <button
+          class="flex flex-col items-center justify-center space-y-1 cursor-pointer"
+        >
+          <div class="w-6 h-6 flex items-center justify-center">
+            <i class="ri-bar-chart-line text-gray-400 text-lg"></i>
+          </div>
+          <a
+            href="https://ithousedaraja.pythonanywhere.com/admin/test_app/testresult/"
+          >
+            <span class="text-xs text-gray-400">Natijalar</span>
+          </a>
+        </button>
+        <button
+          class="flex flex-col items-center justify-center space-y-1 cursor-pointer"
+        >
+          <a href="https://ithousedaraja.pythonanywhere.com/admin">
+            <div class="w-6 h-6 flex items-center justify-center">
+              <i class="ri-user-line text-gray-400 text-lg"></i>
+            </div>
+          </a>
+          <span class="text-xs text-gray-400">Profil</span>
+        </button>
+      </div>
+    </nav>
+
+    <script id="navigation-handler">
+      document.addEventListener("DOMContentLoaded", function () {
+        const navButtons = document.querySelectorAll("nav button");
+
+        navButtons.forEach((button) => {
+          button.addEventListener("click", function () {
+            navButtons.forEach((btn) => {
+              const icon = btn.querySelector("i");
+              const text = btn.querySelector("span");
+              icon.classList.remove("text-primary");
+              icon.classList.add("text-gray-400");
+              text.classList.remove("text-primary", "font-medium");
+              text.classList.add("text-gray-400");
+            });
+
+            const activeIcon = this.querySelector("i");
+            const activeText = this.querySelector("span");
+            activeIcon.classList.remove("text-gray-400");
+            activeIcon.classList.add("text-primary");
+            activeText.classList.remove("text-gray-400");
+            activeText.classList.add("text-primary", "font-medium");
+          });
+        });
+      });
+    </script>
+
+    <script id="test-interactions">
+      document.addEventListener("DOMContentLoaded", function () {
+        const heroButton = document.querySelector("section button");
+        const testCards = document.querySelectorAll(".grid .cursor-pointer");
+        const courseCards = document.querySelectorAll(
+          ".space-y-4 .cursor-pointer"
+        );
+
+        heroButton.addEventListener("click", function () {
+          this.style.transform = "scale(0.95)";
+          setTimeout(() => {
+            this.style.transform = "scale(1)";
+          }, 150);
+        });
+
+        testCards.forEach((card) => {
+          card.addEventListener("click", function () {
+            this.style.transform = "scale(0.98)";
+            setTimeout(() => {
+              this.style.transform = "scale(1)";
+            }, 150);
+          });
+        });
+
+        courseCards.forEach((card) => {
+          card.addEventListener("click", function () {
+            this.style.transform = "scale(0.98)";
+            setTimeout(() => {
+              this.style.transform = "scale(1)";
+            }, 150);
+          });
+        });
+      });
+    </script>
+
+    <script>
+      window.addEventListener("load", () => {
+        setTimeout(() => {
+          const splash = document.getElementById("splash");
+          splash.style.opacity = "0";
+          splash.style.transition = "0.5s";
+          setTimeout(() => splash.remove(), 500);
+        }, 2000); // 2 soniya
+      });
+    </script>
+  </body>
+</html>
